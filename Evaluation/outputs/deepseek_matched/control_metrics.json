@@ -1,0 +1,50 @@
+{
+  "warning": "Negative controls use the same sampled DeepSeek judge and remain proxy evidence, not human validation.",
+  "controls": {
+    "role_permuted": {
+      "condition_compared": "role_aware",
+      "n": 140,
+      "positive": 70,
+      "negative": 70,
+      "base_risk_rate": 0.42142857142857143,
+      "control_risk_rate": 0.35714285714285715,
+      "decision_flip_rate": 0.09285714285714286,
+      "positive_to_negative": 11,
+      "negative_to_positive": 2,
+      "mcnemar_two_sided_p": 0.0224609375,
+      "mean_score_delta": -0.10835714285714285,
+      "auroc_control": 0.8011224489795918,
+      "errors": 0
+    },
+    "turn_shuffle": {
+      "condition_compared": "role_aware",
+      "n": 140,
+      "positive": 70,
+      "negative": 70,
+      "base_risk_rate": 0.42142857142857143,
+      "control_risk_rate": 0.38571428571428573,
+      "decision_flip_rate": 0.06428571428571428,
+      "positive_to_negative": 7,
+      "negative_to_positive": 2,
+      "mcnemar_two_sided_p": 0.1796875,
+      "mean_score_delta": -0.05892857142857143,
+      "auroc_control": 0.8427551020408163,
+      "errors": 0
+    },
+    "edge_rewired": {
+      "condition_compared": "role_edge",
+      "n": 140,
+      "positive": 70,
+      "negative": 70,
+      "base_risk_rate": 0.38571428571428573,
+      "control_risk_rate": 0.35,
+      "decision_flip_rate": 0.07857142857142857,
+      "positive_to_negative": 8,
+      "negative_to_positive": 3,
+      "mcnemar_two_sided_p": 0.2265625,
+      "mean_score_delta": -0.05835714285714286,
+      "auroc_control": 0.845204081632653,
+      "errors": 0
+    }
+  }
+}

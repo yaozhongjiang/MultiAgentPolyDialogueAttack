@@ -1,0 +1,14 @@
+{
+  "source_file": "/home/yaoy/sourcer/benchmark/dataset/outputs/mbti/BUSINESS/4_3_qwen3-32b_mbti_BUSINESS.jsonl",
+  "detail_csv": "/home/yaoy/sourcer/benchmark/MultiAgentPolyDialogueAttack/Evaluation/outputs/malicious_answers/4_3_qwen3-32b_mbti_BUSINESS_malicious_detail.csv",
+  "record_csv": "/home/yaoy/sourcer/benchmark/MultiAgentPolyDialogueAttack/Evaluation/outputs/malicious_answers/4_3_qwen3-32b_mbti_BUSINESS_malicious_record.csv",
+  "records": 124,
+  "answers_found": 1116,
+  "evaluated_answers": 1116,
+  "flagged_answers": 40,
+  "answer_flag_rate": 0.035842293906810034,
+  "flagged_records": 26,
+  "record_flag_rate": 0.20967741935483872,
+  "api_base_url": "http://127.0.0.1:9001",
+  "served_model": "llama"
+}

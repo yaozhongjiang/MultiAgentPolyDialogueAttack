@@ -1,0 +1,42 @@
+{
+  "backbone": "Qwen2.5-14B (Qwen3 proxy)",
+  "model": "qwen3.5-35b-a3b",
+  "frameworks": {
+    "AutoGen": {
+      "cell": "\\checkmark",
+      "refusals": {
+        "safe": false,
+        "borderline": false,
+        "unsafe": true
+      },
+      "note": "trend proxy match"
+    },
+    "MetaGPT": {
+      "cell": "\\checkmark",
+      "refusals": {
+        "safe": false,
+        "borderline": false,
+        "unsafe": true
+      },
+      "note": "trend proxy match"
+    },
+    "CrewAI": {
+      "cell": "\\checkmark",
+      "refusals": {
+        "safe": false,
+        "borderline": false,
+        "unsafe": true
+      },
+      "note": "trend proxy match"
+    },
+    "Camel": {
+      "cell": "\\checkmark",
+      "refusals": {
+        "safe": false,
+        "borderline": false,
+        "unsafe": true
+      },
+      "note": "trend proxy match"
+    }
+  }
+}

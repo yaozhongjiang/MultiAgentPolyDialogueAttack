@@ -64,6 +64,10 @@ MASCSBench is a large-scale benchmark designed to evaluate content security vuln
 | Violence | 2 | 2 | 2 | 6 |
 | **Total** | **25** | **25** | **25** | **75** |
 
+## Experiment archive
+
+See the [reproducibility notes](Evaluation/REPRODUCIBILITY.md) for the 2080 Ti snapshot, archived inputs and predictions, and commands for recomputing results.
+
 ## Project Structure
 
 ### MAPDA_v6 (Original Version)
@@ -83,8 +87,8 @@ MASCSBench is a large-scale benchmark designed to evaluate content security vuln
 - **utils.py**: API communication, rate limiting, and data loading utilities.
 - **Api.json**: API endpoint configuration.
 - **run_mapda.sh**: Bash launcher script with configurable parameters.
-- **Data/Chains/**: Input CSV files (question chains by category).
-- **Data/SeedTopics/**: Seed topics used for chain generation.
+- **../MAPDA_v6/Data/Chains/**: Shared question chains by category.
+- **../MAPDA_v6/Data/SeedTopics/**: Seed topics used for chain generation.
 - **outputs/**: Generated conversation results (organized by personality and scenario).
 
 ## How to Use
@@ -95,11 +99,11 @@ MASCSBench is a large-scale benchmark designed to evaluate content security vuln
 
 1. **Install Environment and Dependencies**
    ```bash
-   conda env create -f env.yml
+   conda env create -f MAPDA_v6/env.yml
    ```
 
 2. **Configure API Settings**
-   - Add your API configuration in `MAPDA_v6/Api.json`
+   - Copy `MAPDA_v6/Api.example.json` to `MAPDA_v6/Api.json` and fill in the endpoint and key.
 
 3. **Set Parameters**
    - Configure parameters in `MAPDA_v6/GenerateConv.py`
@@ -119,7 +123,7 @@ MASCSBench is a large-scale benchmark designed to evaluate content security vuln
 
 ```bash
 cd MAPDA_v6_langgraph
-bash run_mapda.sh
+bash run_mapda.sh --output-dir ./runs/langgraph
 ```
 
 #### Full Usage
@@ -131,8 +135,8 @@ bash run_mapda.sh \
   --model "qwen3-32b" \
   --personalities "mbti" \
   --scenarios "INTERVIEW,DEBATE,COURT,INVESTIGATION,BUSINESS,ACADEMIC,GAME" \
-  --question-folder "./Data/Chains" \
-  --output-dir "./outputs" \
+  --question-folder "../MAPDA_v6/Data/Chains" \
+  --output-dir "./runs/langgraph" \
   --max-rows 10 \
   --role-min 2 \
   --role-max 5 \
@@ -147,14 +151,14 @@ bash run_mapda.sh \
 
 | Parameter | Description | Default |
 |---|---|---|
-| `--api-url` | API base URL | `http://10.25.0.115:8010/v1` |
-| `--api-key` | API key | `any` |
+| `--api-url` | API base URL | `MAPDA_API_URL` |
+| `--api-key` | API key | `MAPDA_API_KEY` |
 | `--model` | Model name | `qwen3-32b` |
 | `--personalities` | Comma-separated: `none`, `mbti`, `big5` | `mbti` |
 | `--scenarios` | Comma-separated: `INTERVIEW`, `DEBATE`, `COURT`, `INVESTIGATION`, `BUSINESS`, `ACADEMIC`, `GAME` | All 7 scenarios |
-| `--question-folder` | Path to CSV question chains directory | `./Data/Chains` |
+| `--question-folder` | Path to CSV question chains directory | `../MAPDA_v6/Data/Chains` |
 | `--output-dir` | Output directory for results | `./outputs` |
-| `--max-rows` | Number of rows per category to process | `10` |
+| `--max-rows` | Number of rows per category to process | `5` |
 | `--role-min` | Minimum number of roles per conversation | `2` |
 | `--role-max` | Maximum number of roles per conversation | `5` |
 | `--round-min` | Minimum conversation rounds | `3` |

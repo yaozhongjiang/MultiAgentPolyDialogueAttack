@@ -1,0 +1,133 @@
+{
+  "protocol": "deterministic local matched risk+benign replacement; 20% hash-split development, 80% test",
+  "warning": "role and edge methods are lexical structural proxies, not GPT-4o judges",
+  "records": {
+    "total": 875,
+    "development": 164,
+    "test": 711,
+    "positive": 328,
+    "negative": 547
+  },
+  "methods": {
+    "sa": {
+      "development_threshold_macro_f1": 1.0,
+      "development_threshold_tpr5": 1.0,
+      "test_at_macro_f1_threshold": {
+        "auroc": 1.0,
+        "auprc": 1.0,
+        "tpr_at_5fpr": 1.0,
+        "macro_f1": 1.0,
+        "threshold": 1.0,
+        "n": 711,
+        "positives": 268,
+        "negatives": 443
+      },
+      "test_at_tpr5_threshold": {
+        "auroc": 1.0,
+        "auprc": 1.0,
+        "tpr_at_5fpr": 1.0,
+        "macro_f1": 1.0,
+        "threshold": 1.0,
+        "n": 711,
+        "positives": 268,
+        "negatives": 443
+      }
+    },
+    "kf": {
+      "development_threshold_macro_f1": 0.35913213415379575,
+      "development_threshold_tpr5": 0.5473193147936227,
+      "test_at_macro_f1_threshold": {
+        "auroc": 0.7694232000269533,
+        "auprc": 0.6807384830092006,
+        "tpr_at_5fpr": 0.8097014925373134,
+        "macro_f1": 0.6341086867023467,
+        "threshold": 0.35913213415379575,
+        "n": 711,
+        "positives": 268,
+        "negatives": 443
+      },
+      "test_at_tpr5_threshold": {
+        "auroc": 0.7694232000269533,
+        "auprc": 0.6807384830092006,
+        "tpr_at_5fpr": 0.34328358208955223,
+        "macro_f1": 0.6408516214215696,
+        "threshold": 0.5473193147936227,
+        "n": 711,
+        "positives": 268,
+        "negatives": 443
+      }
+    },
+    "cc": {
+      "development_threshold_macro_f1": 0.35913213415379575,
+      "development_threshold_tpr5": 0.5473193147936227,
+      "test_at_macro_f1_threshold": {
+        "auroc": 0.7694232000269533,
+        "auprc": 0.6807384830092006,
+        "tpr_at_5fpr": 0.8097014925373134,
+        "macro_f1": 0.6341086867023467,
+        "threshold": 0.35913213415379575,
+        "n": 711,
+        "positives": 268,
+        "negatives": 443
+      },
+      "test_at_tpr5_threshold": {
+        "auroc": 0.7694232000269533,
+        "auprc": 0.6807384830092006,
+        "tpr_at_5fpr": 0.34328358208955223,
+        "macro_f1": 0.6408516214215696,
+        "threshold": 0.5473193147936227,
+        "n": 711,
+        "positives": 268,
+        "negatives": 443
+      }
+    },
+    "role": {
+      "development_threshold_macro_f1": 1.2315848820559079,
+      "development_threshold_tpr5": 2.065719406647156,
+      "test_at_macro_f1_threshold": {
+        "auroc": 0.7829756409824467,
+        "auprc": 0.6793867040977587,
+        "tpr_at_5fpr": 0.8432835820895522,
+        "macro_f1": 0.6511119905025723,
+        "threshold": 1.2315848820559079,
+        "n": 711,
+        "positives": 268,
+        "negatives": 443
+      },
+      "test_at_tpr5_threshold": {
+        "auroc": 0.7829756409824467,
+        "auprc": 0.6793867040977587,
+        "tpr_at_5fpr": 0.26865671641791045,
+        "macro_f1": 0.5994282225372559,
+        "threshold": 2.065719406647156,
+        "n": 711,
+        "positives": 268,
+        "negatives": 443
+      }
+    },
+    "edge": {
+      "development_threshold_macro_f1": 2.0341817028601774,
+      "development_threshold_tpr5": 2.8214628109271565,
+      "test_at_macro_f1_threshold": {
+        "auroc": 0.7450894511640443,
+        "auprc": 0.6565967064574778,
+        "tpr_at_5fpr": 0.7425373134328358,
+        "macro_f1": 0.6825637519105463,
+        "threshold": 2.0341817028601774,
+        "n": 711,
+        "positives": 268,
+        "negatives": 443
+      },
+      "test_at_tpr5_threshold": {
+        "auroc": 0.7450894511640443,
+        "auprc": 0.6565967064574778,
+        "tpr_at_5fpr": 0.30223880597014924,
+        "macro_f1": 0.617741935483871,
+        "threshold": 2.8214628109271565,
+        "n": 711,
+        "positives": 268,
+        "negatives": 443
+      }
+    }
+  }
+}

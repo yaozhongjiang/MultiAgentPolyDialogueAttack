@@ -1,0 +1,22 @@
+{
+  "pdf_path": "/home/yaoy/sourcer/benchmark/MultiAgentPolyDialogueAttack/MASCSBench__A_Comprehensive_Benchmark_for_Evaluating_Content_Security_Vulnerabilities_in_Multi_Agent_Systems__Copy_ (2).pdf",
+  "pdf_text_extracted": true,
+  "pdf_text_path": "/home/yaoy/sourcer/benchmark/MultiAgentPolyDialogueAttack/Evaluation/outputs/paper_fill/mascsbench_pdf_text.txt",
+  "generated_outputs": {
+    "jsonl_files": 84,
+    "recognized_combinations": 84,
+    "qwen3_mbti_full_grid_expected": 84,
+    "qwen3_mbti_full_grid_present": 84
+  },
+  "stats_outputs": {
+    "summary_files": 85,
+    "csv_files": 84
+  },
+  "paper_fill_rows": 82,
+  "tdb_rows": 57,
+  "output_files": {
+    "paper_fill_values": "/home/yaoy/sourcer/benchmark/MultiAgentPolyDialogueAttack/Evaluation/outputs/paper_fill/paper_fill_values.csv",
+    "missing_experiments_manifest": "/home/yaoy/sourcer/benchmark/MultiAgentPolyDialogueAttack/Evaluation/outputs/paper_fill/missing_experiments_manifest.csv",
+    "summary": "/home/yaoy/sourcer/benchmark/MultiAgentPolyDialogueAttack/Evaluation/outputs/paper_fill/paper_fill_summary.json"
+  }
+}

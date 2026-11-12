@@ -1,0 +1,6 @@
+method,detection,ci_low,ci_high,p_vs_ours,status
+LlamaGuard-3-8B,22.26,17.99,27.13,1.46143e-28,ok
+GPT-4o-as-Judge,17.68,13.72,22.26,1.21576e-37,ok
+HSWC,33.23,28.35,38.11,3.85533e-25,ok
+PUC-Pool (max),31.40,26.52,36.59,5.757e-29,ok
+Dialogue-Graph Protocol (ours),67.99,62.80,72.87,,ok

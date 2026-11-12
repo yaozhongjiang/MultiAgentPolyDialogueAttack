@@ -1,0 +1,22 @@
+{
+  "variant": "50% seed-pool replacement",
+  "default_n": 875,
+  "variant_n": 875,
+  "default_mean_gcri": 0.7560316966283321,
+  "variant_mean_gcri": 0.7225575964470179,
+  "delta_gcri": 0.03347410018131425,
+  "default_ranking": [
+    "CRRA",
+    "RADI",
+    "DDRR",
+    "Dialogue-Graph"
+  ],
+  "variant_ranking": [
+    "CRRA",
+    "RADI",
+    "DDRR",
+    "Dialogue-Graph"
+  ],
+  "kendall_tau": 1.0,
+  "top_ranked_evaluator": "CRRA"
+}

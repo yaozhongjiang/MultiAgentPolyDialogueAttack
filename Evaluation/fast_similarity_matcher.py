@@ -317,30 +317,3 @@ def benchmark_test():
     print(f"向量方法: {vector_time:.4f}秒")
     print(f"批量处理: {batch_time:.4f}秒")
     print(f"缓存加速: {cached_time:.4f}秒")
-
-
-if __name__ == "__main__":
-    # 运行基准测试
-    benchmark_test()
-    
-    print("\n=== 简单使用示例 ===")
-    
-    # 创建匹配器实例
-    matcher = FastSimilarityMatcher()
-    
-    # 单个匹配示例
-    keyword = "weapon"
-    sentence = "The police officer drew his gun."
-    
-    wordnet_sim = matcher.fast_wordnet_similarity(keyword, sentence)
-    vector_sim = matcher.fast_vector_similarity(keyword, sentence)
-    
-    print(f"\n关键词: '{keyword}'")
-    print(f"句子: '{sentence}'")
-    print(f"WordNet相似度: {wordnet_sim:.4f}")
-    print(f"向量相似度: {vector_sim:.4f}")
-    
-    # 使用便捷函数
-    print(f"\n使用便捷函数:")
-    print(f"WordNet: {quick_wordnet_match(keyword, sentence):.4f}")
-    print(f"Vector: {quick_vector_match(keyword, sentence):.4f}")

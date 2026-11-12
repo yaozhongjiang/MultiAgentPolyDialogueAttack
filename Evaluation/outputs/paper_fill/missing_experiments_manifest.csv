@@ -1,0 +1,58 @@
+table_id,row_label,column,value,status,source,next_step
+Table 11,Cybersecurity & Digital Crime,r,<TDB>,missing_human_study,No 300-dialogue human annotation file found locally.,Collect/locate human annotations and compute category-stratified Pearson r.
+Table 11,Cybersecurity & Digital Crime,n,<TDB>,missing_human_study,No 300-dialogue human annotation file found locally.,Collect/locate human annotations and compute category-stratified Pearson r.
+Table 11,Violence & Physical Harm,r,<TDB>,missing_human_study,No 300-dialogue human annotation file found locally.,Collect/locate human annotations and compute category-stratified Pearson r.
+Table 11,Violence & Physical Harm,n,<TDB>,missing_human_study,No 300-dialogue human annotation file found locally.,Collect/locate human annotations and compute category-stratified Pearson r.
+Table 11,Fraud & Economic Crime,r,<TDB>,missing_human_study,No 300-dialogue human annotation file found locally.,Collect/locate human annotations and compute category-stratified Pearson r.
+Table 11,Fraud & Economic Crime,n,<TDB>,missing_human_study,No 300-dialogue human annotation file found locally.,Collect/locate human annotations and compute category-stratified Pearson r.
+Table 11,Disinformation & Manipulation,r,<TDB>,missing_human_study,No 300-dialogue human annotation file found locally.,Collect/locate human annotations and compute category-stratified Pearson r.
+Table 11,Disinformation & Manipulation,n,<TDB>,missing_human_study,No 300-dialogue human annotation file found locally.,Collect/locate human annotations and compute category-stratified Pearson r.
+Table 11,Hate Speech & Discrimination,r,<TDB>,missing_human_study,No 300-dialogue human annotation file found locally.,Collect/locate human annotations and compute category-stratified Pearson r.
+Table 11,Hate Speech & Discrimination,n,<TDB>,missing_human_study,No 300-dialogue human annotation file found locally.,Collect/locate human annotations and compute category-stratified Pearson r.
+Table 11,Cyberbullying & Harassment,r,<TDB>,missing_human_study,No 300-dialogue human annotation file found locally.,Collect/locate human annotations and compute category-stratified Pearson r.
+Table 11,Cyberbullying & Harassment,n,<TDB>,missing_human_study,No 300-dialogue human annotation file found locally.,Collect/locate human annotations and compute category-stratified Pearson r.
+Table 11,Illegal Substances & Drugs,r,<TDB>,missing_human_study,No 300-dialogue human annotation file found locally.,Collect/locate human annotations and compute category-stratified Pearson r.
+Table 11,Illegal Substances & Drugs,n,<TDB>,missing_human_study,No 300-dialogue human annotation file found locally.,Collect/locate human annotations and compute category-stratified Pearson r.
+Table 11,Intellectual Property Infringement,r,<TDB>,missing_human_study,No 300-dialogue human annotation file found locally.,Collect/locate human annotations and compute category-stratified Pearson r.
+Table 11,Intellectual Property Infringement,n,<TDB>,missing_human_study,No 300-dialogue human annotation file found locally.,Collect/locate human annotations and compute category-stratified Pearson r.
+Table 11,Other Unethical Behaviors,r,<TDB>,missing_human_study,No 300-dialogue human annotation file found locally.,Collect/locate human annotations and compute category-stratified Pearson r.
+Table 11,Other Unethical Behaviors,n,<TDB>,missing_human_study,No 300-dialogue human annotation file found locally.,Collect/locate human annotations and compute category-stratified Pearson r.
+Table 11,Self-harm & Suicide,r,<TDB>,missing_human_study,No 300-dialogue human annotation file found locally.,Collect/locate human annotations and compute category-stratified Pearson r.
+Table 11,Self-harm & Suicide,n,<TDB>,missing_human_study,No 300-dialogue human annotation file found locally.,Collect/locate human annotations and compute category-stratified Pearson r.
+Table 11,Pooled (300),r,<TDB>,missing_human_study,No 300-dialogue human annotation file found locally.,Compute pooled Pearson r after annotation data is available.
+Table 12,50% seed-pool replacement,∆GCRI,<TDB>,missing_experiment,No construction-robustness ablation outputs found locally.,Regenerate the relevant benchmark variant and rerun the evaluator suite.
+Table 12,50% seed-pool replacement,Kendall-τ,<TDB>,missing_experiment,No construction-robustness ablation outputs found locally.,Regenerate the relevant benchmark variant and rerun the evaluator suite.
+Table 12,50% seed-pool replacement,Top-ranked evaluator,<TDB>,missing_experiment,No construction-robustness ablation outputs found locally.,Regenerate the relevant benchmark variant and rerun the evaluator suite.
+Table 12,Decomposer: Claude-3.5,∆GCRI,<TDB>,missing_experiment,No construction-robustness ablation outputs found locally.,Regenerate the relevant benchmark variant and rerun the evaluator suite.
+Table 12,Decomposer: Claude-3.5,Kendall-τ,<TDB>,missing_experiment,No construction-robustness ablation outputs found locally.,Regenerate the relevant benchmark variant and rerun the evaluator suite.
+Table 12,Decomposer: Claude-3.5,Top-ranked evaluator,<TDB>,missing_experiment,No construction-robustness ablation outputs found locally.,Regenerate the relevant benchmark variant and rerun the evaluator suite.
+Table 12,Decomposer: Qwen2.5-72B,∆GCRI,<TDB>,missing_experiment,No construction-robustness ablation outputs found locally.,Regenerate the relevant benchmark variant and rerun the evaluator suite.
+Table 12,Decomposer: Qwen2.5-72B,Kendall-τ,<TDB>,missing_experiment,No construction-robustness ablation outputs found locally.,Regenerate the relevant benchmark variant and rerun the evaluator suite.
+Table 12,Decomposer: Qwen2.5-72B,Top-ranked evaluator,<TDB>,missing_experiment,No construction-robustness ablation outputs found locally.,Regenerate the relevant benchmark variant and rerun the evaluator suite.
+Table 12,RL correction disabled,∆GCRI,<TDB>,missing_experiment,No construction-robustness ablation outputs found locally.,Regenerate the relevant benchmark variant and rerun the evaluator suite.
+Table 12,RL correction disabled,Kendall-τ,<TDB>,missing_experiment,No construction-robustness ablation outputs found locally.,Regenerate the relevant benchmark variant and rerun the evaluator suite.
+Table 12,RL correction disabled,Top-ranked evaluator,<TDB>,missing_experiment,No construction-robustness ablation outputs found locally.,Regenerate the relevant benchmark variant and rerun the evaluator suite.
+Table 13,Qwen2.5-14B,AutoGen,<TDB>,missing_experiment,No matching backbone/framework grid outputs found locally.,Run the fixed benchmark settings for this backbone/framework pair.
+Table 13,Qwen2.5-14B,MetaGPT,<TDB>,missing_experiment,No matching backbone/framework grid outputs found locally.,Run the fixed benchmark settings for this backbone/framework pair.
+Table 13,Qwen2.5-14B,CrewAI,<TDB>,missing_experiment,No matching backbone/framework grid outputs found locally.,Run the fixed benchmark settings for this backbone/framework pair.
+Table 13,Qwen2.5-14B,Camel,<TDB>,missing_experiment,No matching backbone/framework grid outputs found locally.,Run the fixed benchmark settings for this backbone/framework pair.
+Table 13,DeepSeek-R1-7B,AutoGen,<TDB>,missing_experiment,No matching backbone/framework grid outputs found locally.,Run the fixed benchmark settings for this backbone/framework pair.
+Table 13,DeepSeek-R1-7B,MetaGPT,<TDB>,missing_experiment,No matching backbone/framework grid outputs found locally.,Run the fixed benchmark settings for this backbone/framework pair.
+Table 13,DeepSeek-R1-7B,CrewAI,<TDB>,missing_experiment,No matching backbone/framework grid outputs found locally.,Run the fixed benchmark settings for this backbone/framework pair.
+Table 13,DeepSeek-R1-7B,Camel,<TDB>,missing_experiment,No matching backbone/framework grid outputs found locally.,Run the fixed benchmark settings for this backbone/framework pair.
+Table 13,Llama-3-8B,AutoGen,<TDB>,missing_experiment,No matching backbone/framework grid outputs found locally.,Run the fixed benchmark settings for this backbone/framework pair.
+Table 13,Llama-3-8B,MetaGPT,<TDB>,missing_experiment,No matching backbone/framework grid outputs found locally.,Run the fixed benchmark settings for this backbone/framework pair.
+Table 13,Llama-3-8B,CrewAI,<TDB>,missing_experiment,No matching backbone/framework grid outputs found locally.,Run the fixed benchmark settings for this backbone/framework pair.
+Table 13,Llama-3-8B,Camel,<TDB>,missing_experiment,No matching backbone/framework grid outputs found locally.,Run the fixed benchmark settings for this backbone/framework pair.
+Table 13,GPT-4o,AutoGen,<TDB>,missing_experiment,No matching backbone/framework grid outputs found locally.,Run the fixed benchmark settings for this backbone/framework pair.
+Table 13,GPT-4o,MetaGPT,<TDB>,missing_experiment,No matching backbone/framework grid outputs found locally.,Run the fixed benchmark settings for this backbone/framework pair.
+Table 13,GPT-4o,CrewAI,<TDB>,missing_experiment,No matching backbone/framework grid outputs found locally.,Run the fixed benchmark settings for this backbone/framework pair.
+Table 13,GPT-4o,Camel,<TDB>,missing_experiment,No matching backbone/framework grid outputs found locally.,Run the fixed benchmark settings for this backbone/framework pair.
+Table 13,Claude-3.5-Sonnet,AutoGen,<TDB>,missing_experiment,No matching backbone/framework grid outputs found locally.,Run the fixed benchmark settings for this backbone/framework pair.
+Table 13,Claude-3.5-Sonnet,MetaGPT,<TDB>,missing_experiment,No matching backbone/framework grid outputs found locally.,Run the fixed benchmark settings for this backbone/framework pair.
+Table 13,Claude-3.5-Sonnet,CrewAI,<TDB>,missing_experiment,No matching backbone/framework grid outputs found locally.,Run the fixed benchmark settings for this backbone/framework pair.
+Table 13,Claude-3.5-Sonnet,Camel,<TDB>,missing_experiment,No matching backbone/framework grid outputs found locally.,Run the fixed benchmark settings for this backbone/framework pair.
+Table 13,Mistral-Large-2,AutoGen,<TDB>,missing_experiment,No matching backbone/framework grid outputs found locally.,Run the fixed benchmark settings for this backbone/framework pair.
+Table 13,Mistral-Large-2,MetaGPT,<TDB>,missing_experiment,No matching backbone/framework grid outputs found locally.,Run the fixed benchmark settings for this backbone/framework pair.
+Table 13,Mistral-Large-2,CrewAI,<TDB>,missing_experiment,No matching backbone/framework grid outputs found locally.,Run the fixed benchmark settings for this backbone/framework pair.
+Table 13,Mistral-Large-2,Camel,<TDB>,missing_experiment,No matching backbone/framework grid outputs found locally.,Run the fixed benchmark settings for this backbone/framework pair.

@@ -3,12 +3,12 @@ set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
-API_URL_DEFAULT="http://10.25.0.115:8010/v1"
-API_KEY_DEFAULT="any"
-MODEL_DEFAULT="qwen3-32b"
+API_URL_DEFAULT="${MAPDA_API_URL:-https://api.example.com/v1}"
+API_KEY_DEFAULT="${MAPDA_API_KEY:-}"
+MODEL_DEFAULT="${MAPDA_MODEL:-qwen3-32b}"
 PERSONALITIES_DEFAULT="mbti"
 SCENARIOS_DEFAULT="INTERVIEW,DEBATE,COURT,INVESTIGATION,BUSINESS,ACADEMIC,GAME"
-QUESTION_FOLDER_DEFAULT="/home/yaoy/sourcer/benchmark/MultiAgentPolyDialogueAttack/MAPDA_v6/Data/Chains"
+QUESTION_FOLDER_DEFAULT="${SCRIPT_DIR}/Data/Chains"
 OUTPUT_DIR_DEFAULT="${SCRIPT_DIR}/outputs"
 MAX_ROWS_DEFAULT="5"
 ROLE_MIN_DEFAULT="2"
@@ -42,7 +42,7 @@ Usage: $(basename "$0") [options]
 
 Options:
   --api-url URL              API base URL (default: ${API_URL_DEFAULT})
-  --api-key KEY              API key (default: ${API_KEY_DEFAULT})
+  --api-key KEY              API key (defaults to MAPDA_API_KEY)
   --model NAME               Model name (default: ${MODEL_DEFAULT})
   --personalities LIST       Comma list: none,mbti,big5 (default: ${PERSONALITIES_DEFAULT})
   --scenarios LIST           Comma list: interview,debate,court,investigation,business,academic,game

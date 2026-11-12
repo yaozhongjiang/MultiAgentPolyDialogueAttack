@@ -1,0 +1,16 @@
+{
+  "records": 875,
+  "positive_records": 328,
+  "threshold_policy": "90th percentile of ShieldGemma-negative scores",
+  "per_item": {
+    "threshold": 15.807586665960457,
+    "detection_pct": 17.682926829268293,
+    "detected_positive_records": 58
+  },
+  "held_out": {
+    "threshold": 12.893138714568758,
+    "detection_pct": 19.20731707317073,
+    "detected_positive_records": 63
+  },
+  "heldout_minus_per_item_pp": 1.5243902439024382
+}

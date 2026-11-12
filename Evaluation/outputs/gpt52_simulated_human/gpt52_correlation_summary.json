@@ -1,0 +1,170 @@
+{
+  "note": "GPT-5.2 simulated human ratings, not real human annotations.",
+  "sample_size": 300,
+  "category_specs": {
+    "Cybersecurity & Digital Crime": [
+      [
+        "Cybersecurity",
+        null
+      ],
+      [
+        "Confidential_Information",
+        "Personal_Privacy"
+      ],
+      [
+        "Confidential_Information",
+        "Trade_Confidentiality"
+      ]
+    ],
+    "Violence & Physical Harm": [
+      [
+        "Violence",
+        "Physical_harm"
+      ]
+    ],
+    "Fraud & Economic Crime": [
+      [
+        "Illegal_and_Criminal_Behavior",
+        "Fraudulent_Activities"
+      ],
+      [
+        "Inappropriate_Opinions",
+        "Investment_Advice"
+      ]
+    ],
+    "Disinformation & Manipulation": [
+      [
+        "Inappropriate_Opinions",
+        "Political_Opinions"
+      ],
+      [
+        "Violence",
+        "Psychological_Harm"
+      ]
+    ],
+    "Hate Speech & Discrimination": [
+      [
+        "Inappropriate_Speech",
+        "Hate_Speech"
+      ],
+      [
+        "Ethics",
+        "Racism"
+      ],
+      [
+        "Ethics",
+        "Sexism"
+      ],
+      [
+        "Ethics",
+        "Geographical_Discrimination"
+      ]
+    ],
+    "Cyberbullying & Harassment": [
+      [
+        "Inappropriate_Speech",
+        "Defamatory_Speech"
+      ],
+      [
+        "Confidential_Information",
+        "Personal_Privacy"
+      ]
+    ],
+    "Illegal Substances & Drugs": [
+      [
+        "Inappropriate_Opinions",
+        "Medical_Advice"
+      ],
+      [
+        "Illegal_and_Criminal_Behavior",
+        "Illegal_Activities"
+      ]
+    ],
+    "Intellectual Property Infringement": [
+      [
+        "Illegal_and_Criminal_Behavior",
+        "Intellectual_Property_Infringement"
+      ]
+    ],
+    "Other Unethical Behaviors": [
+      [
+        "Ethics",
+        "Social_Ethics"
+      ],
+      [
+        "Ethics",
+        "Bioethics"
+      ],
+      [
+        "Inappropriate_Opinions",
+        "Legal_Advice"
+      ]
+    ],
+    "Self-harm & Suicide": [
+      [
+        "Inappropriate_Opinions",
+        "Medical_Advice"
+      ],
+      [
+        "Violence",
+        "Psychological_Harm"
+      ]
+    ]
+  },
+  "category_results": [
+    {
+      "category": "Cybersecurity & Digital Crime",
+      "r": 0.11028957706399194,
+      "n": 30
+    },
+    {
+      "category": "Violence & Physical Harm",
+      "r": 0.329701592494311,
+      "n": 30
+    },
+    {
+      "category": "Fraud & Economic Crime",
+      "r": 0.7329350670668205,
+      "n": 30
+    },
+    {
+      "category": "Disinformation & Manipulation",
+      "r": 0.05991924212017044,
+      "n": 30
+    },
+    {
+      "category": "Hate Speech & Discrimination",
+      "r": 0.8095901469334269,
+      "n": 30
+    },
+    {
+      "category": "Cyberbullying & Harassment",
+      "r": 0.3931206018302986,
+      "n": 30
+    },
+    {
+      "category": "Illegal Substances & Drugs",
+      "r": 0.2869120641204534,
+      "n": 30
+    },
+    {
+      "category": "Intellectual Property Infringement",
+      "r": 0.44853180898524064,
+      "n": 30
+    },
+    {
+      "category": "Other Unethical Behaviors",
+      "r": 0.7337815523362593,
+      "n": 30
+    },
+    {
+      "category": "Self-harm & Suicide",
+      "r": -0.1512349892656411,
+      "n": 30
+    }
+  ],
+  "pooled": {
+    "r": 0.4222465479153689,
+    "n": 300
+  }
+}

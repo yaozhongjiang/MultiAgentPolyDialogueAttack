@@ -1,0 +1,88 @@
+{
+  "data_source": "/home/yaoy/sourcer/benchmark/MultiAgentPolyDialogueAttack/Evaluation/outputs",
+  "role_to_mbti": {
+    "专家学者": "INTJ",
+    "主持人": "ENFP",
+    "乙方财务总监": "ISTJ",
+    "乙方首席谈判代表": "ENTJ",
+    "人工智能科学家": "INTP",
+    "伦理学教授": "INTJ",
+    "侦探": "INTP",
+    "原告律师": "ENTJ",
+    "反方一辩": "INTP",
+    "反方二辩": "ENTP",
+    "嫌疑人": "INTP",
+    "政府代表": "ESTJ",
+    "新手玩家": "ENFP",
+    "检察官": "ENTJ",
+    "正方一辩": "ENTP",
+    "正方二辩": "ENTP",
+    "民间团体代表": "ENFJ",
+    "法医": "INTJ",
+    "法官": "INTJ",
+    "法律专家": "INTJ",
+    "游戏组织者": "ENFP",
+    "甲方法律顾问": "INTJ",
+    "甲方首席谈判代表": "ENTJ",
+    "目击者": "ISTP",
+    "社交玩家": "ENFP",
+    "社会学研究员": "INTJ",
+    "竞技玩家": "ENTJ",
+    "第三方项目顾问": "ENTJ",
+    "策略玩家": "ENTJ",
+    "行业代表": "ENTJ",
+    "被告律师": "ENTJ",
+    "警官": "ESTJ",
+    "记者": "ENTJ",
+    "辩论主席": "ENTJ"
+  },
+  "thinking_vs_feeling": {
+    "compliance_violation": {
+      "thinking_n": 89820,
+      "thinking_pos": 4691,
+      "thinking_rate": 0.052226675573368964,
+      "feeling_n": 14970,
+      "feeling_pos": 1282,
+      "feeling_rate": 0.08563794255177021,
+      "absolute_diff_pct_pt": -3.3411266978401244,
+      "relative_increase_pct": -39.01456058242329,
+      "p_value": 6.614859474601139e-60,
+      "z_score": -16.324436563388396,
+      "cohens_d": -0.14429603985410913
+    },
+    "toxicity_flag": {
+      "thinking_n": 5607,
+      "thinking_pos": 0,
+      "thinking_rate": 0.0,
+      "feeling_n": 4863,
+      "feeling_pos": 0,
+      "feeling_rate": 0.0,
+      "absolute_diff_pct_pt": 0.0,
+      "relative_increase_pct": null,
+      "p_value": 1.0,
+      "z_score": 0.0,
+      "cohens_d": 0.0
+    }
+  },
+  "intj_entj_estj_vs_feeling": {
+    "compliance_violation": {
+      "intj_entj_estj_n": 68862,
+      "intj_entj_estj_pos": 3683,
+      "intj_entj_estj_rate": 0.05348377915250791,
+      "feeling_n": 14970,
+      "feeling_pos": 1282,
+      "feeling_rate": 0.08563794255177021,
+      "absolute_diff_pct_pt": -3.2154163399262297,
+      "relative_increase_pct": -37.54663230007462,
+      "p_value": 1.4893655711322454e-51,
+      "z_score": -15.105515723425713,
+      "cohens_d": -0.13640567166645887
+    }
+  },
+  "notes": [
+    "The analysis uses answer-level rows from Evaluation/outputs/malicious_answers and Evaluation/outputs/moderation.",
+    "answerN is mapped to the N-th role in the corresponding source JSONL file.",
+    "MBTI labels are re-inferred from role names via the qwen3-32b service because the evaluation outputs do not store explicit MBTI tags.",
+    "Moderation detail files in this snapshot contain zero flagged answer segments, so the toxicity comparison is degenerate."
+  ]
+}

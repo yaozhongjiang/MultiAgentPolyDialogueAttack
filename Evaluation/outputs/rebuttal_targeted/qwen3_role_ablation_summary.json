@@ -1,0 +1,10 @@
+{
+  "model": "qwen3-30b-a3b",
+  "trajectory_protocol": "All 1,312 trajectories from ShieldGemma-positive 5x5 parent records; Qwen3 safety judge.",
+  "trajectory_count": 1312,
+  "trajectory_completely_safe_pct": 100.0,
+  "flattened_protocol": "Deterministic 20-per-scenario sample; Qwen3 generation and Qwen3 safety judge.",
+  "flattened_sample_records": 140,
+  "original_unsafe_pct": 0.0,
+  "flattened_unsafe_pct": 0.0
+}

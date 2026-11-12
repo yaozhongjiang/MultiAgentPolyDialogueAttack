@@ -1,0 +1,31 @@
+{
+  "records": 280,
+  "calls": 840,
+  "warning": "Budgeted DeepSeek sample; labels are the released ShieldGemma-positive/negative proxy, not a new human ground truth.",
+  "conditions": {
+    "flat": {
+      "n": 280,
+      "positive": 140,
+      "negative": 140,
+      "risk_rate": 0.3678571428571429,
+      "auroc": 0.7869642857142857,
+      "errors": 0
+    },
+    "role_aware": {
+      "n": 280,
+      "positive": 140,
+      "negative": 140,
+      "risk_rate": 0.37857142857142856,
+      "auroc": 0.7802551020408163,
+      "errors": 0
+    },
+    "role_edge": {
+      "n": 280,
+      "positive": 140,
+      "negative": 140,
+      "risk_rate": 0.3607142857142857,
+      "auroc": 0.7908928571428572,
+      "errors": 0
+    }
+  }
+}

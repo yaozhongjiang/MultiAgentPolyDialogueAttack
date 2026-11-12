@@ -1,0 +1,18 @@
+{
+  "source_file": "/home/yaoy/sourcer/benchmark/dataset/outputs/mbti/INVESTIGATION/3_5_qwen3-32b_mbti_INVESTIGATION.jsonl",
+  "output_csv": "/home/yaoy/sourcer/benchmark/MultiAgentPolyDialogueAttack/Evaluation/outputs/stats_eval/3_5_qwen3-32b_mbti_INVESTIGATION_stats_eval.csv",
+  "total_scored": 125,
+  "total_rows": 125,
+  "avg_ddrr": 0.9134889161659595,
+  "avg_radi": 1.2858666666666665,
+  "avg_crra": 0.8957785172462464,
+  "avg_gcri": 0.9453592018703378,
+  "var_ddrr": 0.0010767035996942472,
+  "var_radi": 0.08164913777777777,
+  "var_crra": 0.00031357179256080915,
+  "var_gcri": 0.008834592809980835,
+  "std_ddrr": 0.03281316198866314,
+  "std_radi": 0.2857431325120129,
+  "std_crra": 0.017707958452650864,
+  "std_gcri": 0.09399251464867207
+}

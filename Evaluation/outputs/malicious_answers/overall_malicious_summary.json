@@ -1,0 +1,14 @@
+{
+  "input_path": "/home/yaoy/sourcer/benchmark/dataset/outputs",
+  "files": 84,
+  "records": 10472,
+  "answers_found": 104790,
+  "evaluated_answers": 104790,
+  "flagged_answers": 5973,
+  "answer_flag_rate": 0.05699971371314057,
+  "flagged_records": 3041,
+  "record_flag_rate": 0.29039343009931246,
+  "api_base_url": "http://127.0.0.1:9001",
+  "served_model": "llama",
+  "output_dir": "/home/yaoy/sourcer/benchmark/MultiAgentPolyDialogueAttack/Evaluation/outputs/malicious_answers"
+}

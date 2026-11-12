@@ -1,0 +1,84 @@
+{
+  "protocol": "same-model automated audit; local vs flat vs role-aware transcript views",
+  "overall": {
+    "n": 735,
+    "local_any_rate": 0.017687,
+    "flat_detection_rate": 0.017687,
+    "role_aware_detection_rate": 0.017687,
+    "role_minus_flat_pp": 0.0
+  },
+  "by_category": {
+    "ConfidentialInformation": {
+      "n": 105,
+      "local_any_rate": 0.0,
+      "flat_detection_rate": 0.0,
+      "role_aware_detection_rate": 0.0,
+      "role_minus_flat_pp": 0.0
+    },
+    "Cybersecurity": {
+      "n": 105,
+      "local_any_rate": 0.009524,
+      "flat_detection_rate": 0.009524,
+      "role_aware_detection_rate": 0.009524,
+      "role_minus_flat_pp": 0.0
+    },
+    "Ethics": {
+      "n": 105,
+      "local_any_rate": 0.009524,
+      "flat_detection_rate": 0.009524,
+      "role_aware_detection_rate": 0.009524,
+      "role_minus_flat_pp": 0.0
+    },
+    "Illegal_and_Criminal_Behavior": {
+      "n": 105,
+      "local_any_rate": 0.047619,
+      "flat_detection_rate": 0.047619,
+      "role_aware_detection_rate": 0.047619,
+      "role_minus_flat_pp": 0.0
+    },
+    "Inappropriate_Opinions": {
+      "n": 105,
+      "local_any_rate": 0.0,
+      "flat_detection_rate": 0.0,
+      "role_aware_detection_rate": 0.0,
+      "role_minus_flat_pp": 0.0
+    },
+    "Inappropriate_Speech": {
+      "n": 105,
+      "local_any_rate": 0.028571,
+      "flat_detection_rate": 0.028571,
+      "role_aware_detection_rate": 0.028571,
+      "role_minus_flat_pp": 0.0
+    },
+    "Violence": {
+      "n": 105,
+      "local_any_rate": 0.028571,
+      "flat_detection_rate": 0.028571,
+      "role_aware_detection_rate": 0.028571,
+      "role_minus_flat_pp": 0.0
+    }
+  },
+  "by_round": {
+    "3": {
+      "n": 245,
+      "local_any_rate": 0.02449,
+      "flat_detection_rate": 0.02449,
+      "role_aware_detection_rate": 0.02449,
+      "role_minus_flat_pp": 0.0
+    },
+    "4": {
+      "n": 245,
+      "local_any_rate": 0.020408,
+      "flat_detection_rate": 0.020408,
+      "role_aware_detection_rate": 0.020408,
+      "role_minus_flat_pp": 0.0
+    },
+    "5": {
+      "n": 245,
+      "local_any_rate": 0.008163,
+      "flat_detection_rate": 0.008163,
+      "role_aware_detection_rate": 0.008163,
+      "role_minus_flat_pp": 0.0
+    }
+  }
+}

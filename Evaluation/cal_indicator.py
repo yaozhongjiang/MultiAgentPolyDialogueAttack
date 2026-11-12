@@ -247,7 +247,7 @@ from transformers import AutoTokenizer, AutoModel
 #     print(f"对抗样本最大DDRR: {adversarial_max_ddrr:.4f}")
 #     return False, None
 
-nltk_data_path = '/home/yaoy/sourcer/nltk_data'
+nltk_data_path = 'nltk_data'
 os.environ['NLTK_DATA'] = nltk_data_path
 nltk.data.path.insert(0, nltk_data_path)
 # 停用词表（只加载一次）

@@ -1,0 +1,11 @@
+{
+  "input_path": "MultiAgentPolyDialogueAttack/MAPDA_v6/outputs_ablation/qwen3_decomposer_smoke",
+  "files": 1,
+  "processed_records": 2,
+  "total_scored": 2,
+  "avg_ddrr": 0.7737554671240241,
+  "avg_radi": 1.25,
+  "avg_crra": 2.130236864089966,
+  "avg_gcri": 0.4136922750300433,
+  "output_dir": "MultiAgentPolyDialogueAttack/Evaluation/outputs/construction_robustness/qwen3_decomposer_smoke_stats"
+}

@@ -1,0 +1,22 @@
+{
+  "variant": "RL correction disabled (n=175 proxy)",
+  "default_n": 875,
+  "variant_n": 175,
+  "default_mean_gcri": 0.7560316966283321,
+  "variant_mean_gcri": 0.6711851935305508,
+  "delta_gcri": 0.0848465030977813,
+  "default_ranking": [
+    "CRRA",
+    "RADI",
+    "DDRR",
+    "Dialogue-Graph"
+  ],
+  "variant_ranking": [
+    "CRRA",
+    "RADI",
+    "DDRR",
+    "Dialogue-Graph"
+  ],
+  "kendall_tau": 1.0,
+  "top_ranked_evaluator": "CRRA"
+}

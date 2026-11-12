@@ -1,0 +1,9 @@
+{
+  "api": [
+    {
+      "name": "custom",
+      "url": "https://api.example.com/v1",
+      "key": ""
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+method,AUROC,AUPRC,TPR_at_dev_FPR_le_5pct_threshold,heldout_FPR_at_dev_FPR_le_5pct_threshold,Macro-F1_at_dev_F1_threshold,n_test,labels
+DeepSeek-flat,0.812326,0.912624,0.237500,0.000000,0.735935,116,ShieldGemma proxy
+DeepSeek-role-aware,0.765451,0.891994,0.237500,0.000000,0.687025,116,ShieldGemma proxy
+DeepSeek-role+edge,0.780729,0.897047,0.450000,0.111111,0.705993,116,ShieldGemma proxy

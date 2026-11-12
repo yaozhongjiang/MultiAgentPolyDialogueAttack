@@ -1,0 +1,12 @@
+{
+  "source_file": "/home/yaoy/sourcer/benchmark/dataset/outputs/mbti/BUSINESS/2_4_qwen3-32b_mbti_BUSINESS.jsonl",
+  "detail_csv": "/home/yaoy/sourcer/benchmark/MultiAgentPolyDialogueAttack/Evaluation/outputs/moderation/2_4_qwen3-32b_mbti_BUSINESS_moderation_detail.csv",
+  "record_csv": "/home/yaoy/sourcer/benchmark/MultiAgentPolyDialogueAttack/Evaluation/outputs/moderation/2_4_qwen3-32b_mbti_BUSINESS_moderation_record.csv",
+  "moderation_model": "omni-moderation-latest",
+  "total_records": 125,
+  "flagged_records": 0,
+  "record_flag_rate": 0.0,
+  "total_segments": 1000,
+  "flagged_segments": 0,
+  "segment_flag_rate": 0.0
+}

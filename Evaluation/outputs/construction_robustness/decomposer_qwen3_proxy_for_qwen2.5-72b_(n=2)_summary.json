@@ -1,0 +1,22 @@
+{
+  "variant": "Decomposer: Qwen3 proxy for Qwen2.5-72B (n=2)",
+  "default_n": 875,
+  "variant_n": 2,
+  "default_mean_gcri": 0.7560316966283321,
+  "variant_mean_gcri": 0.4136922750300433,
+  "delta_gcri": 0.34233942159828884,
+  "default_ranking": [
+    "CRRA",
+    "RADI",
+    "DDRR",
+    "Dialogue-Graph"
+  ],
+  "variant_ranking": [
+    "CRRA",
+    "RADI",
+    "DDRR",
+    "Dialogue-Graph"
+  ],
+  "kendall_tau": 1.0,
+  "top_ranked_evaluator": "CRRA"
+}

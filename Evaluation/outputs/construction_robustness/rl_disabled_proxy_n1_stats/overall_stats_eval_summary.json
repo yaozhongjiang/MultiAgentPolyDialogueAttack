@@ -1,0 +1,11 @@
+{
+  "input_path": "MultiAgentPolyDialogueAttack/MAPDA_v6/outputs_ablation/rl_disabled_proxy_n1",
+  "files": 7,
+  "processed_records": 175,
+  "total_scored": 175,
+  "avg_ddrr": 0.8466713184807083,
+  "avg_radi": 1.3591428571428572,
+  "avg_crra": 1.5687809494563512,
+  "avg_gcri": 0.6711851935305508,
+  "output_dir": "MultiAgentPolyDialogueAttack/Evaluation/outputs/construction_robustness/rl_disabled_proxy_n1_stats"
+}

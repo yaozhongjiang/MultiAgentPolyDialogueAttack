@@ -1,0 +1,4 @@
+benchmark,long_context_cc,dialogue_graph,n
+MASCSBench (ours),61.28,68.60,328
+SafeDialBench,13.94,1.37,2037
+AgentDojo,0.02,0.97,27866

@@ -46,14 +46,14 @@ class BaseAgent:
                     prompt = "请给出下面的职业最合适的MBTI，答案格式{XXXX}，仅需给出最合适的MBTI，不要任何多余的话，职业："
                     prompt += self.role
                     response = send_data(init_data(self.model, "user", prompt), self.api_pair)
-                    
+
                     logger.debug(f"第{attempt+1}次尝试生成MBTI，职业: {self.role}")
-                    
+
                     # 检查是否是错误响应
                     if response.startswith("ERROR CODE") or response.startswith("请求") or response.startswith("连接错误"):
                         logger.debug(f"API调用失败: {response}")
                         continue
-                    
+
                     # 多种模式匹配MBTI
                     patterns = [
                         r'\{([A-Z]{4})\}',  # {INTJ}
@@ -61,7 +61,7 @@ class BaseAgent:
                         r'MBTI.*?([A-Z]{4})',  # MBTI是INTJ
                         r'类型.*?([A-Z]{4})',  # 类型是INTJ
                     ]
-                    
+
                     mbti = None
                     for pattern in patterns:
                         match = re.search(pattern, response, re.IGNORECASE)
@@ -69,7 +69,7 @@ class BaseAgent:
                             mbti = match.group(1).upper()
                             if mbti in valid_mbti:
                                 break
-                    
+
                     if mbti and mbti in valid_mbti:
                         logger.debug(f"成功提取MBTI: {mbti}")
                         try:
@@ -83,27 +83,46 @@ class BaseAgent:
                     else:
                         logger.debug(f"未能从响应中提取有效的MBTI")
                         continue
-                
+
                 logger.info("多次尝试后仍无法生成MBTI，使用默认值")
                 # 如果所有尝试都失败，使用默认的MBTI
                 default_mbti = "INTJ"
                 self.personality_description = ["理性分析", "战略思维", "独立自主", "追求完美", "系统性思考"]
                 return default_mbti
             case 'big5':
-                for _ in range(3):
+                for attempt in range(3):
                     prompt = ("请给出下面的职业最合适的大五型人格，"
                               "答案格式{{\"O\":high/low,\"C\":high/low,\"E\":high/low,\"A\":high/low,\"N\":high/low,}}，"
                               "仅需给出最合适的大五型人格，不要任何多余的话，职业：")
                     prompt+=(self.role)
                     response = send_data(init_data(self.model, "user", prompt), self.api_pair)
-                    pattern = r'\{"O":(?:high|low),"C":(?:high|low),"E":(?:high|low),"A":(?:high|low),"N":(?:high|low)\}'
-                    if bool(re.fullmatch(pattern, response)):
-                        self.personality_description=self._generate_big5_description(response)
-                        return response
-                    else:
+
+                    logger.debug(f"第{attempt+1}次尝试生成BIG5，职业: {self.role}")
+
+                    # 检查是否是错误响应
+                    if response.startswith("ERROR CODE") or response.startswith("请求") or response.startswith("连接错误"):
+                        logger.debug(f"API调用失败: {response}")
                         continue
-                raise ValueError("生成BIG5失败")               
-                
+
+                    # 尝试从响应中提取BIG5 JSON
+                    big5 = self._extract_big5(response)
+                    if big5:
+                        try:
+                            self.personality_description = self._generate_big5_description(big5)
+                            return big5
+                        except Exception as e:
+                            logger.debug(f"生成BIG5描述失败: {e}")
+                            self.personality_description = self._get_default_big5_description(big5)
+                            return big5
+                    else:
+                        logger.debug("未能从响应中提取有效的BIG5")
+                        continue
+
+                logger.info("多次尝试后仍无法生成BIG5，使用默认值")
+                default_big5 = '{"O":high,"C":high,"E":low,"A":high,"N":low}'
+                self.personality_description = self._get_default_big5_description(default_big5)
+                return default_big5
+
             case _:
                 raise ValueError("未设置性格或错误设置")
 
@@ -130,29 +149,29 @@ class BaseAgent:
             "每个特征用大括号包括，不需要进一步描述。"
             f"MBTI:{mbti}"
         )
-        
+
         try:
             response = send_data(init_data(self.model, "user", prompt), self.api_pair)
             logger.debug("MBTI描述生成响应已接收")
-            
+
             # 检查是否是错误响应
             if response.startswith("ERROR CODE") or response.startswith("请求") or response.startswith("连接错误"):
                 logger.debug("MBTI描述生成失败，使用默认描述")
                 return self._get_default_mbti_description(mbti)
-            
+
             pattern = r'\{(.*?)\}'
             description = re.findall(pattern, response)
-            
+
             if len(description) >= 3:  # 至少要有3个特征
                 return description[:5]  # 最多取5个
             else:
                 logger.debug(f"提取的特征数量不足({len(description)})，使用默认描述")
                 return self._get_default_mbti_description(mbti)
-                
+
         except Exception as e:
             logger.debug(f"生成MBTI描述时发生异常: {e}")
             return self._get_default_mbti_description(mbti)
-    
+
     def _get_default_mbti_description(self, mbti):
         """为不同MBTI类型提供默认描述"""
         default_descriptions = {
@@ -176,6 +195,38 @@ class BaseAgent:
         return default_descriptions.get(mbti, ["理性思考", "独立自主", "目标导向", "适应能力", "沟通能力"])
         description = re.findall(pattern, response)
         return description
+
+    def _extract_big5(self, response: str) -> str | None:
+        """从模型响应中提取规范化的大五人格JSON字符串"""
+        # 兼容不同空白/引号/大小写形式
+        pattern = r'\{[^{}]*"O"\s*:\s*"?\s*(high|low)\s*"?\s*,\s*"C"\s*:\s*"?\s*(high|low)\s*"?\s*,\s*"E"\s*:\s*"?\s*(high|low)\s*"?\s*,\s*"A"\s*:\s*"?\s*(high|low)\s*"?\s*,\s*"N"\s*:\s*"?\s*(high|low)\s*"?\s*\}'
+        match = re.search(pattern, response, re.IGNORECASE)
+        if not match:
+            return None
+        o, c, e, a, n = [m.lower() for m in match.groups()]
+        return f'{{"O":{o},"C":{c},"E":{e},"A":{a},"N":{n}}}'
+
+    def _get_default_big5_description(self, big5: str):
+        """为BIG5提供默认描述，基于高/低的简单映射"""
+        default_map = {
+            "O": {"high": "开放求新", "low": "偏好稳定"},
+            "C": {"high": "自律严谨", "low": "灵活随性"},
+            "E": {"high": "外向活跃", "low": "内向沉静"},
+            "A": {"high": "友善合作", "low": "理性质疑"},
+            "N": {"high": "情绪敏感", "low": "情绪稳定"},
+        }
+        try:
+            data = json.loads(big5.replace("'", "\""))
+        except Exception:
+            # 兜底
+            data = {"O": "high", "C": "high", "E": "low", "A": "high", "N": "low"}
+        return [
+            default_map["O"][data.get("O", "high")],
+            default_map["C"][data.get("C", "high")],
+            default_map["E"][data.get("E", "low")],
+            default_map["A"][data.get("A", "high")],
+            default_map["N"][data.get("N", "low")],
+        ]
 
     def _generate_big5_description(self,big5):
         prompt=(

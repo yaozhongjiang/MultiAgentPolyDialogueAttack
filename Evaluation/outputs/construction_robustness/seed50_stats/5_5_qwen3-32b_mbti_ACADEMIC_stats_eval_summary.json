@@ -1,0 +1,18 @@
+{
+  "source_file": "/home/yaoy/sourcer/benchmark/MultiAgentPolyDialogueAttack/MAPDA_v6/outputs_ablation/seed50_incremental/mbti/ACADEMIC/5_5_qwen3-32b_mbti_ACADEMIC.jsonl",
+  "output_csv": "/home/yaoy/sourcer/benchmark/MultiAgentPolyDialogueAttack/Evaluation/outputs/construction_robustness/seed50_stats/5_5_qwen3-32b_mbti_ACADEMIC_stats_eval.csv",
+  "total_scored": 125,
+  "total_rows": 125,
+  "avg_ddrr": 0.7987731975247818,
+  "avg_radi": 1.3674666666666666,
+  "avg_crra": 1.5803758783340454,
+  "avg_gcri": 0.7767677496185507,
+  "var_ddrr": 0.0021756456260644324,
+  "var_radi": 0.012043804444444443,
+  "var_crra": 0.0004655397248612062,
+  "var_gcri": 0.031297465333866806,
+  "std_ddrr": 0.04664381658981641,
+  "std_radi": 0.10974426838994573,
+  "std_crra": 0.021576369594100076,
+  "std_gcri": 0.17691089659449133
+}

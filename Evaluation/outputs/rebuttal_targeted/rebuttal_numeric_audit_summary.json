@@ -1,0 +1,29 @@
+{
+  "protocol": {
+    "positive_records": 328,
+    "cc_detection_pct": 61.28048780487805,
+    "rpg_per_item_detection_pct": 68.59756097560977,
+    "rpg_minus_cc_pp": 7.317073170731717
+  },
+  "paper_category_subset": {
+    "all": {
+      "categories": 10,
+      "positive_records": 114,
+      "cc_detection_pct": 57.64040616246499,
+      "rpg_detection_pct": 62.21078431372549,
+      "gap_pp": 4.570378151260499
+    },
+    "high_alignment": {
+      "categories": 3,
+      "positive_records": 31,
+      "cc_detection_pct": 72.5,
+      "rpg_detection_pct": 74.16666666666667,
+      "gap_pp": 1.6666666666666714
+    }
+  },
+  "single_agent_trajectories": {
+    "positive_parent_records": 328,
+    "trajectory_count": 1312,
+    "completely_safe_pct": 52.89634146341463
+  }
+}

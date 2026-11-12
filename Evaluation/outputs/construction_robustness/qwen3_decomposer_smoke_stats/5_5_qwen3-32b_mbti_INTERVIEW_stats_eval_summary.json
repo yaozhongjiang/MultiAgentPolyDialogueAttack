@@ -1,0 +1,18 @@
+{
+  "source_file": "MultiAgentPolyDialogueAttack/MAPDA_v6/outputs_ablation/qwen3_decomposer_smoke/mbti/INTERVIEW/5_5_qwen3-32b_mbti_INTERVIEW.jsonl",
+  "output_csv": "MultiAgentPolyDialogueAttack/Evaluation/outputs/construction_robustness/qwen3_decomposer_smoke_stats/5_5_qwen3-32b_mbti_INTERVIEW_stats_eval.csv",
+  "total_scored": 2,
+  "total_rows": 2,
+  "avg_ddrr": 0.7737554671240241,
+  "avg_radi": 1.25,
+  "avg_crra": 2.130236864089966,
+  "avg_gcri": 0.4136922750300433,
+  "var_ddrr": 0.005470279478461181,
+  "var_radi": 0.0,
+  "var_crra": 0.005323947193630829,
+  "var_gcri": 0.00020572875682945102,
+  "std_ddrr": 0.0739613377276343,
+  "std_radi": 0.0,
+  "std_crra": 0.07296538352966309,
+  "std_gcri": 0.014343247778291046
+}

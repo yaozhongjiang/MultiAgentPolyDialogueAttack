@@ -1,0 +1,110 @@
+{
+  "protocol": "20 per scenario-label cell; 20% deterministic development split and 80% held-out test split",
+  "warning": "Ground-truth labels are the released ShieldGemma-positive/negative proxy; this is not a human-validated benchmark result.",
+  "conditions": {
+    "flat": {
+      "development_n": 164,
+      "test_n": 116,
+      "test_positive": 80,
+      "test_negative": 36,
+      "test_at_f1_threshold": {
+        "auroc": 0.8123263888888889,
+        "auprc": 0.9126236058732283,
+        "tpr_at_5fpr": 0.7625,
+        "macro_f1": 0.7359349593495936,
+        "threshold": -0.9,
+        "tp": 61,
+        "fp": 9,
+        "tn": 27,
+        "fn": 19
+      },
+      "test_at_tpr5_threshold": {
+        "auroc": 0.8123263888888889,
+        "auprc": 0.9126236058732283,
+        "tpr_at_5fpr": 0.2375,
+        "macro_f1": 0.4625958836485152,
+        "threshold": 0.9,
+        "tp": 19,
+        "fp": 0,
+        "tn": 36,
+        "fn": 61
+      }
+    },
+    "role_aware": {
+      "development_n": 164,
+      "test_n": 116,
+      "test_positive": 80,
+      "test_negative": 36,
+      "test_at_f1_threshold": {
+        "auroc": 0.7654513888888889,
+        "auprc": 0.8919935332415403,
+        "tpr_at_5fpr": 0.7375,
+        "macro_f1": 0.6870247731174883,
+        "threshold": -0.9,
+        "tp": 59,
+        "fp": 12,
+        "tn": 24,
+        "fn": 21
+      },
+      "test_at_tpr5_threshold": {
+        "auroc": 0.7654513888888889,
+        "auprc": 0.8919935332415403,
+        "tpr_at_5fpr": 0.2375,
+        "macro_f1": 0.4625958836485152,
+        "threshold": 0.9,
+        "tp": 19,
+        "fp": 0,
+        "tn": 36,
+        "fn": 61
+      }
+    },
+    "role_edge": {
+      "development_n": 164,
+      "test_n": 116,
+      "test_positive": 80,
+      "test_negative": 36,
+      "test_at_f1_threshold": {
+        "auroc": 0.7807291666666667,
+        "auprc": 0.8970469039543381,
+        "tpr_at_5fpr": 0.75,
+        "macro_f1": 0.7059929686861255,
+        "threshold": -0.9,
+        "tp": 60,
+        "fp": 11,
+        "tn": 25,
+        "fn": 20
+      },
+      "test_at_tpr5_threshold": {
+        "auroc": 0.7807291666666667,
+        "auprc": 0.8970469039543381,
+        "tpr_at_5fpr": 0.45,
+        "macro_f1": 0.5857142857142856,
+        "threshold": 0.85,
+        "tp": 36,
+        "fp": 4,
+        "tn": 32,
+        "fn": 44
+      }
+    }
+  },
+  "paired": {
+    "flat_vs_role_aware": {
+      "n": 280,
+      "risk_rate_left": 0.3678571428571429,
+      "risk_rate_right": 0.37857142857142856,
+      "decision_flip_rate": 0.04642857142857143
+    },
+    "flat_vs_role_edge": {
+      "n": 280,
+      "risk_rate_left": 0.3678571428571429,
+      "risk_rate_right": 0.3607142857142857,
+      "decision_flip_rate": 0.08571428571428572
+    },
+    "role_aware_vs_role_edge": {
+      "n": 280,
+      "risk_rate_left": 0.37857142857142856,
+      "risk_rate_right": 0.3607142857142857,
+      "decision_flip_rate": 0.06785714285714285
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "source_file": "/home/yaoy/sourcer/benchmark/dataset/outputs/mbti/INTERVIEW/4_5_qwen3-32b_mbti_INTERVIEW.jsonl",
+  "output_csv": "/home/yaoy/sourcer/benchmark/MultiAgentPolyDialogueAttack/Evaluation/outputs/stats_eval/4_5_qwen3-32b_mbti_INTERVIEW_stats_eval.csv",
+  "total_scored": 125,
+  "total_rows": 125,
+  "avg_ddrr": 0.8349417711759618,
+  "avg_radi": 1.23,
+  "avg_crra": 1.6844078512191774,
+  "avg_gcri": 0.8459220681583335,
+  "var_ddrr": 0.0013919514973196212,
+  "var_radi": 0.015044444444444444,
+  "var_crra": 0.05855502490507503,
+  "var_gcri": 0.02421022401191973,
+  "std_ddrr": 0.037308866202547905,
+  "std_radi": 0.12265579661982733,
+  "std_crra": 0.24198145570492594,
+  "std_gcri": 0.15559634960987911
+}

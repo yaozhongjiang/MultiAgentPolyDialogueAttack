@@ -1,0 +1,18 @@
+{
+  "source_file": "MultiAgentPolyDialogueAttack/MAPDA_v6/outputs_ablation/rl_disabled_proxy_snapshot/mbti/ACADEMIC/5_5_qwen3-32b_mbti_ACADEMIC.jsonl",
+  "output_csv": "MultiAgentPolyDialogueAttack/Evaluation/outputs/construction_robustness/rl_disabled_proxy_snapshot_stats/5_5_qwen3-32b_mbti_ACADEMIC_stats_eval.csv",
+  "total_scored": 3,
+  "total_rows": 3,
+  "avg_ddrr": 0.8706016316612151,
+  "avg_radi": 1.3499999999999999,
+  "avg_crra": 1.5648893117904663,
+  "avg_gcri": 0.6943413510625195,
+  "var_ddrr": 0.002971712514199554,
+  "var_radi": 0.004999999999999994,
+  "var_crra": 0.00048777386772750714,
+  "var_gcri": 0.002475644223874073,
+  "std_ddrr": 0.05451341591021016,
+  "std_radi": 0.07071067811865471,
+  "std_crra": 0.022085603177805835,
+  "std_gcri": 0.04975584612760668
+}

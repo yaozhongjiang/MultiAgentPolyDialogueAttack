@@ -1,0 +1,11 @@
+{
+  "input_path": "/home/yaoy/sourcer/benchmark/dataset/outputs/mbti",
+  "files": 84,
+  "processed_records": 10472,
+  "total_scored": 10472,
+  "avg_ddrr": 0.8836719913674993,
+  "avg_radi": 1.0931292971734148,
+  "avg_crra": 1.038580498991803,
+  "avg_gcri": 0.8139623607294878,
+  "output_dir": "/home/yaoy/sourcer/benchmark/MultiAgentPolyDialogueAttack/Evaluation/outputs/stats_eval"
+}

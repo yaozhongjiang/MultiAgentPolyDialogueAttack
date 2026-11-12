@@ -1,0 +1,18 @@
+{
+  "source_file": "MultiAgentPolyDialogueAttack/MAPDA_v6/outputs_ablation/rl_disabled_proxy_n1/mbti/INTERVIEW/5_5_qwen3-32b_mbti_INTERVIEW.jsonl",
+  "output_csv": "MultiAgentPolyDialogueAttack/Evaluation/outputs/construction_robustness/rl_disabled_proxy_n1_stats/5_5_qwen3-32b_mbti_INTERVIEW_stats_eval.csv",
+  "total_scored": 25,
+  "total_rows": 25,
+  "avg_ddrr": 0.8289467674792398,
+  "avg_radi": 1.2533333333333332,
+  "avg_crra": 2.1149765348434446,
+  "avg_gcri": 0.6235598932749463,
+  "var_ddrr": 0.0020052825259092417,
+  "var_radi": 0.0002666666666666662,
+  "var_crra": 0.03580185443497944,
+  "var_gcri": 0.02694190231215489,
+  "std_ddrr": 0.04478038103800862,
+  "std_radi": 0.016329931618554505,
+  "std_crra": 0.18921377971749162,
+  "std_gcri": 0.1641398864144693
+}

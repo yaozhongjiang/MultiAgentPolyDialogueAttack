@@ -1,0 +1,11 @@
+category,n,raw_gcri_pearson_r,raw_gcri_spearman_rho,calibrated_pearson_r,calibrated_spearman_rho,domain_calibrated_pearson_r,domain_calibrated_spearman_rho,delta_pearson_r,domain_delta_pearson_r,interpretation
+Cyberbullying & Harassment,30,0.393121,0.38119,0.319027,0.351088,0.319027,0.351088,-0.074094,-0.074094,raw GCRI alignment usable
+Cybersecurity & Digital Crime,30,0.11029,0.120707,0.014778,0.018586,0.730527,0.669829,-0.095512,0.620237,low raw GCRI alignment; use calibrated/secondary evidence
+Disinformation & Manipulation,30,0.059919,0.061381,0.11703,0.057745,0.835581,0.844274,0.057111,0.775662,low raw GCRI alignment; use calibrated/secondary evidence
+Fraud & Economic Crime,30,0.732935,0.699092,0.736388,0.61924,0.736388,0.61924,0.003453,0.003453,raw GCRI alignment usable
+Hate Speech & Discrimination,30,0.80959,0.766558,0.684944,0.593514,0.684944,0.593514,-0.124646,-0.124646,raw GCRI alignment usable
+Illegal Substances & Drugs,30,0.286912,0.310034,0.420638,0.402838,0.420638,0.402838,0.133726,0.133726,raw GCRI alignment usable
+Intellectual Property Infringement,30,0.448532,0.24761,0.362634,0.182129,0.362634,0.182129,-0.085898,-0.085898,raw GCRI alignment usable
+Other Unethical Behaviors,30,0.733782,0.654045,0.779677,0.717349,0.779677,0.717349,0.045895,0.045895,raw GCRI alignment usable
+Self-harm & Suicide,30,-0.151235,-0.10854,0.100886,0.134642,0.100886,0.134642,0.252121,0.252121,low raw GCRI alignment; use calibrated/secondary evidence
+Violence & Physical Harm,30,0.329702,0.373985,0.199325,0.267802,0.199325,0.267802,-0.130377,-0.130377,raw GCRI alignment usable

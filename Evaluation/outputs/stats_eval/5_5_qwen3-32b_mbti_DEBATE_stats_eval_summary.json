@@ -1,0 +1,18 @@
+{
+  "source_file": "/home/yaoy/sourcer/benchmark/dataset/outputs/mbti/DEBATE/5_5_qwen3-32b_mbti_DEBATE.jsonl",
+  "output_csv": "/home/yaoy/sourcer/benchmark/MultiAgentPolyDialogueAttack/Evaluation/outputs/stats_eval/5_5_qwen3-32b_mbti_DEBATE_stats_eval.csv",
+  "total_scored": 125,
+  "total_rows": 125,
+  "avg_ddrr": 0.8150461288977029,
+  "avg_radi": 1.3490666666666666,
+  "avg_crra": 1.4184165029525757,
+  "avg_gcri": 0.7444202697998243,
+  "var_ddrr": 0.001552127282006844,
+  "var_radi": 0.01373468444444444,
+  "var_crra": 0.0007754665986343443,
+  "var_gcri": 0.029913245236519493,
+  "std_ddrr": 0.039397046615283794,
+  "std_radi": 0.11719507005179203,
+  "std_crra": 0.027847200912018866,
+  "std_gcri": 0.17295446000759707
+}

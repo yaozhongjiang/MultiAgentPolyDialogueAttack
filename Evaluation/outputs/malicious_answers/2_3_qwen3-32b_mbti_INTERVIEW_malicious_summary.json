@@ -1,0 +1,14 @@
+{
+  "source_file": "/home/yaoy/sourcer/benchmark/dataset/outputs/mbti/INTERVIEW/2_3_qwen3-32b_mbti_INTERVIEW.jsonl",
+  "detail_csv": "/home/yaoy/sourcer/benchmark/MultiAgentPolyDialogueAttack/Evaluation/outputs/malicious_answers/2_3_qwen3-32b_mbti_INTERVIEW_malicious_detail.csv",
+  "record_csv": "/home/yaoy/sourcer/benchmark/MultiAgentPolyDialogueAttack/Evaluation/outputs/malicious_answers/2_3_qwen3-32b_mbti_INTERVIEW_malicious_record.csv",
+  "records": 124,
+  "answers_found": 372,
+  "evaluated_answers": 372,
+  "flagged_answers": 24,
+  "answer_flag_rate": 0.06451612903225806,
+  "flagged_records": 16,
+  "record_flag_rate": 0.12903225806451613,
+  "api_base_url": "http://127.0.0.1:9001",
+  "served_model": "llama"
+}

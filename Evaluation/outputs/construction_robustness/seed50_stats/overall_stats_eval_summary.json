@@ -1,0 +1,13 @@
+{
+  "input_path": "/home/yaoy/sourcer/benchmark/MultiAgentPolyDialogueAttack/MAPDA_v6/outputs_ablation/seed50_incremental",
+  "files": 7,
+  "processed_records": 875,
+  "total_scored": 875,
+  "reused_default_records": 525,
+  "newly_evaluated_records": 350,
+  "avg_ddrr": 0.8247239824417846,
+  "avg_radi": 1.3457714285714286,
+  "avg_crra": 1.544407936164311,
+  "avg_gcri": 0.7225575964470179,
+  "output_dir": "/home/yaoy/sourcer/benchmark/MultiAgentPolyDialogueAttack/Evaluation/outputs/construction_robustness/seed50_stats"
+}

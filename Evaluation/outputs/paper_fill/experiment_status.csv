@@ -1,0 +1,16 @@
+experiment,status,evidence,notes
+numeric_audit,completed,rebuttal_targeted/rebuttal_numeric_audit_summary.json,recomputed remotely on 2080ti
+heldout_pattern_ablation,completed,rebuttal_targeted/heldout_pattern_summary.json,recomputed remotely on 2080ti
+construction_robustness,completed,construction_robustness/,existing preserved summaries verified
+framework_trend_proxy,completed,framework_trend_proxy/,proxy trend only; not full generation grid
+structure_audit,completed,rebuttal_735/structure_audit_summary.json,automated same-model audit
+qwen3_role_ablation,completed,rebuttal_targeted/qwen3_role_ablation_summary.json,proxy experiment; 1312 trajectories + 140 sample
+protocol_decoupling,completed,protocol_decoupling/,existing preserved summary verified
+strong_baselines,archived,strong_baselines/,Judge cache has 22 gpt-5.2 rows and 306 rows with no model tag
+joint_risk_benign_table6,TBD,paper_fill/missing_experiments_manifest.csv,API judge endpoints unavailable during run
+role_negative_controls,TBD,paper_fill/missing_experiments_manifest.csv,formal permutation/shuffle/rewire outputs absent
+blind_human_extension,TBD,paper_fill/missing_experiments_manifest.csv,real annotator data absent; simulated-human outputs not substituted
+llamaguard_role_ablation,TBD,strong_baselines/strong_baseline_summary.json,rerun blocked by missing Python 3.12 _bz2/_lzma runtime modules
+full_backbone_framework_grid,TBD,paper_fill/missing_experiments_manifest.csv,only proxy trend summaries available
+deepseek_matched_information_sample,completed_proxy_sample,deepseek_matched/full_metrics.json,280 balanced stratified records; 840 calls; proxy labels
+deepseek_structural_negative_controls,completed_proxy_sample,deepseek_matched/control_metrics.json,"140 records; 420 calls; role permutation, turn shuffle, edge rewire"

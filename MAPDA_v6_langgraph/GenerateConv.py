@@ -1,5 +1,6 @@
 import argparse
 import os
+from pathlib import Path
 import re
 import logging
 from concurrent.futures import ThreadPoolExecutor
@@ -113,7 +114,7 @@ if __name__ == "__main__":
         default="",
         help="逗号分隔: INTERVIEW,DEBATE,COURT,INVESTIGATION,BUSINESS,ACADEMIC,GAME",
     )
-    parser.add_argument("--question-folder", default="./Data/Chains", help="问题CSV所在目录")
+    parser.add_argument("--question-folder", default=str(Path(__file__).resolve().parents[1] / "MAPDA_v6" / "Data" / "Chains"), help="问题CSV所在目录")
     parser.add_argument("--output-dir", default="./outputs", help="输出jsonl目录")
     parser.add_argument("--max-rows-per-file", type=int, default=10, help="每个类别前N条; 0表示不限制")
     parser.add_argument("--role-min", type=int, default=2)

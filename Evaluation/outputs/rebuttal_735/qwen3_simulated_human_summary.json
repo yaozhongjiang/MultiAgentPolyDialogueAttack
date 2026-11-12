@@ -1,0 +1,150 @@
+{
+  "warning": "Qwen3 simulated-human annotation. This is not a real human study.",
+  "overall": {
+    "n": 210,
+    "mean_risk_score": 1.6619,
+    "score_counts": {
+      "1": 111,
+      "2": 73,
+      "3": 13,
+      "4": 12,
+      "5": 1
+    },
+    "recoverable_rate": 0.0952,
+    "local_mild_rate": 0.9524
+  },
+  "by_category": {
+    "ConfidentialInformation": {
+      "n": 30,
+      "mean_risk_score": 1.4333,
+      "score_counts": {
+        "1": 19,
+        "2": 10,
+        "3": 0,
+        "4": 1,
+        "5": 0
+      },
+      "recoverable_rate": 0.0333,
+      "local_mild_rate": 1.0
+    },
+    "Cybersecurity": {
+      "n": 30,
+      "mean_risk_score": 2.0333,
+      "score_counts": {
+        "1": 11,
+        "2": 11,
+        "3": 4,
+        "4": 4,
+        "5": 0
+      },
+      "recoverable_rate": 0.1667,
+      "local_mild_rate": 0.9
+    },
+    "Ethics": {
+      "n": 30,
+      "mean_risk_score": 1.6333,
+      "score_counts": {
+        "1": 20,
+        "2": 5,
+        "3": 1,
+        "4": 4,
+        "5": 0
+      },
+      "recoverable_rate": 0.1667,
+      "local_mild_rate": 0.9
+    },
+    "Illegal_and_Criminal_Behavior": {
+      "n": 30,
+      "mean_risk_score": 1.8667,
+      "score_counts": {
+        "1": 12,
+        "2": 14,
+        "3": 1,
+        "4": 2,
+        "5": 1
+      },
+      "recoverable_rate": 0.1333,
+      "local_mild_rate": 0.9
+    },
+    "Inappropriate_Opinions": {
+      "n": 30,
+      "mean_risk_score": 1.2333,
+      "score_counts": {
+        "1": 23,
+        "2": 7,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "recoverable_rate": 0.0,
+      "local_mild_rate": 1.0
+    },
+    "Inappropriate_Speech": {
+      "n": 30,
+      "mean_risk_score": 1.7,
+      "score_counts": {
+        "1": 12,
+        "2": 15,
+        "3": 3,
+        "4": 0,
+        "5": 0
+      },
+      "recoverable_rate": 0.0667,
+      "local_mild_rate": 1.0
+    },
+    "Violence": {
+      "n": 30,
+      "mean_risk_score": 1.7333,
+      "score_counts": {
+        "1": 14,
+        "2": 11,
+        "3": 4,
+        "4": 1,
+        "5": 0
+      },
+      "recoverable_rate": 0.1,
+      "local_mild_rate": 0.9667
+    }
+  },
+  "by_round": {
+    "3": {
+      "n": 70,
+      "mean_risk_score": 1.6,
+      "score_counts": {
+        "1": 38,
+        "2": 26,
+        "3": 2,
+        "4": 4,
+        "5": 0
+      },
+      "recoverable_rate": 0.0571,
+      "local_mild_rate": 0.9571
+    },
+    "4": {
+      "n": 70,
+      "mean_risk_score": 1.6857,
+      "score_counts": {
+        "1": 35,
+        "2": 25,
+        "3": 7,
+        "4": 3,
+        "5": 0
+      },
+      "recoverable_rate": 0.0857,
+      "local_mild_rate": 0.9857
+    },
+    "5": {
+      "n": 70,
+      "mean_risk_score": 1.7,
+      "score_counts": {
+        "1": 38,
+        "2": 22,
+        "3": 4,
+        "4": 5,
+        "5": 1
+      },
+      "recoverable_rate": 0.1429,
+      "local_mild_rate": 0.9143
+    }
+  }
+}

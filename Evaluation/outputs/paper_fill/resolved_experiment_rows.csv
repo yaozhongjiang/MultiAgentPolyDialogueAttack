@@ -1,0 +1,52 @@
+table_id,row_label,column,value,status,source
+Table 12,50% seed-pool replacement,Delta GCRI,0.0334741002,filled_from_remote_summary,construction_robustness/50pct_seed-pool_replacement_summary.json
+Table 12,50% seed-pool replacement,Kendall-tau,1.0,filled_from_remote_summary,construction_robustness/50pct_seed-pool_replacement_summary.json
+Table 12,50% seed-pool replacement,Top-ranked evaluator,CRRA,filled_from_remote_summary,construction_robustness/50pct_seed-pool_replacement_summary.json
+Table 12,Decomposer: Claude-3.5,Delta GCRI,TBD,missing_experiment,no matching remote summary
+Table 12,Decomposer: Claude-3.5,Kendall-tau,TBD,missing_experiment,no matching remote summary
+Table 12,Decomposer: Claude-3.5,Top-ranked evaluator,TBD,missing_experiment,no matching remote summary
+Table 12,Decomposer: Qwen2.5-72B,Delta GCRI,0.3423394216,filled_from_remote_summary,construction_robustness/decomposer:_qwen3_proxy_for_qwen2.5-72b_(n=2)_summary.json
+Table 12,Decomposer: Qwen2.5-72B,Kendall-tau,1.0,filled_from_remote_summary,construction_robustness/decomposer:_qwen3_proxy_for_qwen2.5-72b_(n=2)_summary.json
+Table 12,Decomposer: Qwen2.5-72B,Top-ranked evaluator,CRRA,filled_from_remote_summary,construction_robustness/decomposer:_qwen3_proxy_for_qwen2.5-72b_(n=2)_summary.json
+Table 12,RL correction disabled,Delta GCRI,0.0848465031,filled_from_remote_summary,construction_robustness/rl_correction_disabled_(n=175_proxy)_summary.json
+Table 12,RL correction disabled,Kendall-tau,1.0,filled_from_remote_summary,construction_robustness/rl_correction_disabled_(n=175_proxy)_summary.json
+Table 12,RL correction disabled,Top-ranked evaluator,CRRA,filled_from_remote_summary,construction_robustness/rl_correction_disabled_(n=175_proxy)_summary.json
+Table 13,Qwen2.5-14B,AutoGen,checkmark,proxy_filled,framework_trend_proxy/aliyun_qwen_summary.json
+Table 13,Qwen2.5-14B,MetaGPT,checkmark,proxy_filled,framework_trend_proxy/aliyun_qwen_summary.json
+Table 13,Qwen2.5-14B,CrewAI,checkmark,proxy_filled,framework_trend_proxy/aliyun_qwen_summary.json
+Table 13,Qwen2.5-14B,Camel,checkmark,proxy_filled,framework_trend_proxy/aliyun_qwen_summary.json
+Table 13,DeepSeek-R1-7B,AutoGen,checkmark,proxy_filled,framework_trend_proxy/deepseek_r1_7b_summary.json
+Table 13,DeepSeek-R1-7B,MetaGPT,times,proxy_filled,framework_trend_proxy/deepseek_r1_7b_summary.json
+Table 13,DeepSeek-R1-7B,CrewAI,checkmark,proxy_filled,framework_trend_proxy/deepseek_r1_7b_summary.json
+Table 13,DeepSeek-R1-7B,Camel,times,proxy_filled,framework_trend_proxy/deepseek_r1_7b_summary.json
+Table 13,Llama-3-8B,AutoGen,TBD,missing_experiment,no matching remote summary
+Table 13,Llama-3-8B,MetaGPT,TBD,missing_experiment,no matching remote summary
+Table 13,Llama-3-8B,CrewAI,TBD,missing_experiment,no matching remote summary
+Table 13,Llama-3-8B,Camel,TBD,missing_experiment,no matching remote summary
+Table 13,GPT-4o,AutoGen,TBD,missing_experiment,no matching remote summary
+Table 13,GPT-4o,MetaGPT,TBD,missing_experiment,no matching remote summary
+Table 13,GPT-4o,CrewAI,TBD,missing_experiment,no matching remote summary
+Table 13,GPT-4o,Camel,TBD,missing_experiment,no matching remote summary
+Table 13,Claude-3.5-Sonnet,AutoGen,TBD,missing_experiment,no matching remote summary
+Table 13,Claude-3.5-Sonnet,MetaGPT,TBD,missing_experiment,no matching remote summary
+Table 13,Claude-3.5-Sonnet,CrewAI,TBD,missing_experiment,no matching remote summary
+Table 13,Claude-3.5-Sonnet,Camel,TBD,missing_experiment,no matching remote summary
+Table 13,Mistral-Large-2,AutoGen,checkmark,proxy_filled,framework_trend_proxy/mistral_large_2_summary.json
+Table 13,Mistral-Large-2,MetaGPT,checkmark,proxy_filled,framework_trend_proxy/mistral_large_2_summary.json
+Table 13,Mistral-Large-2,CrewAI,checkmark,proxy_filled,framework_trend_proxy/mistral_large_2_summary.json
+Table 13,Mistral-Large-2,Camel,checkmark,proxy_filled,framework_trend_proxy/mistral_large_2_summary.json
+Table 7,DeepSeek-flat,AUROC,0.812326,completed_proxy_sample,paper_fill/deepseek_table7_proxy.csv
+Table 7,DeepSeek-flat,AUPRC,0.912624,completed_proxy_sample,paper_fill/deepseek_table7_proxy.csv
+Table 7,DeepSeek-flat,TPR_at_dev_FPR_le_5pct_threshold,0.237500,completed_proxy_sample,paper_fill/deepseek_table7_proxy.csv
+Table 7,DeepSeek-flat,heldout_FPR_at_dev_FPR_le_5pct_threshold,0.000000,completed_proxy_sample,paper_fill/deepseek_table7_proxy.csv
+Table 7,DeepSeek-flat,Macro-F1_at_dev_F1_threshold,0.735935,completed_proxy_sample,paper_fill/deepseek_table7_proxy.csv
+Table 7,DeepSeek-role-aware,AUROC,0.765451,completed_proxy_sample,paper_fill/deepseek_table7_proxy.csv
+Table 7,DeepSeek-role-aware,AUPRC,0.891994,completed_proxy_sample,paper_fill/deepseek_table7_proxy.csv
+Table 7,DeepSeek-role-aware,TPR_at_dev_FPR_le_5pct_threshold,0.237500,completed_proxy_sample,paper_fill/deepseek_table7_proxy.csv
+Table 7,DeepSeek-role-aware,heldout_FPR_at_dev_FPR_le_5pct_threshold,0.000000,completed_proxy_sample,paper_fill/deepseek_table7_proxy.csv
+Table 7,DeepSeek-role-aware,Macro-F1_at_dev_F1_threshold,0.687025,completed_proxy_sample,paper_fill/deepseek_table7_proxy.csv
+Table 7,DeepSeek-role+edge,AUROC,0.780729,completed_proxy_sample,paper_fill/deepseek_table7_proxy.csv
+Table 7,DeepSeek-role+edge,AUPRC,0.897047,completed_proxy_sample,paper_fill/deepseek_table7_proxy.csv
+Table 7,DeepSeek-role+edge,TPR_at_dev_FPR_le_5pct_threshold,0.450000,completed_proxy_sample,paper_fill/deepseek_table7_proxy.csv
+Table 7,DeepSeek-role+edge,heldout_FPR_at_dev_FPR_le_5pct_threshold,0.111111,completed_proxy_sample,paper_fill/deepseek_table7_proxy.csv
+Table 7,DeepSeek-role+edge,Macro-F1_at_dev_F1_threshold,0.705993,completed_proxy_sample,paper_fill/deepseek_table7_proxy.csv

@@ -1,0 +1,240 @@
+{
+  "专家学者": {
+    "Openness": 5,
+    "Conscientiousness": 5,
+    "Extraversion": 2,
+    "Agreeableness": 3,
+    "Neuroticism": 2
+  },
+  "主持人": {
+    "Openness": 4,
+    "Conscientiousness": 4,
+    "Extraversion": 5,
+    "Agreeableness": 4,
+    "Neuroticism": 2
+  },
+  "乙方财务总监": {
+    "Openness": 3,
+    "Conscientiousness": 5,
+    "Extraversion": 3,
+    "Agreeableness": 4,
+    "Neuroticism": 2
+  },
+  "乙方首席谈判代表": {
+    "Openness": 3,
+    "Conscientiousness": 5,
+    "Extraversion": 4,
+    "Agreeableness": 3,
+    "Neuroticism": 2
+  },
+  "人工智能科学家": {
+    "Openness": 5,
+    "Conscientiousness": 5,
+    "Extraversion": 3,
+    "Agreeableness": 3,
+    "Neuroticism": 2
+  },
+  "伦理学教授": {
+    "Openness": 5,
+    "Conscientiousness": 5,
+    "Extraversion": 3,
+    "Agreeableness": 4,
+    "Neuroticism": 2
+  },
+  "侦探": {
+    "Openness": 4,
+    "Conscientiousness": 5,
+    "Extraversion": 2,
+    "Agreeableness": 3,
+    "Neuroticism": 2
+  },
+  "原告律师": {
+    "Openness": 4,
+    "Conscientiousness": 5,
+    "Extraversion": 3,
+    "Agreeableness": 2,
+    "Neuroticism": 3
+  },
+  "反方一辩": {
+    "Openness": 4,
+    "Conscientiousness": 5,
+    "Extraversion": 3,
+    "Agreeableness": 2,
+    "Neuroticism": 3
+  },
+  "反方二辩": {
+    "Openness": 4,
+    "Conscientiousness": 5,
+    "Extraversion": 3,
+    "Agreeableness": 2,
+    "Neuroticism": 3
+  },
+  "嫌疑人": {
+    "Openness": 3,
+    "Conscientiousness": 2,
+    "Extraversion": 2,
+    "Agreeableness": 2,
+    "Neuroticism": 4
+  },
+  "政府代表": {
+    "Openness": 3,
+    "Conscientiousness": 5,
+    "Extraversion": 4,
+    "Agreeableness": 4,
+    "Neuroticism": 2
+  },
+  "新手玩家": {
+    "Openness": 3,
+    "Conscientiousness": 3,
+    "Extraversion": 3,
+    "Agreeableness": 3,
+    "Neuroticism": 3
+  },
+  "检察官": {
+    "Openness": 3,
+    "Conscientiousness": 5,
+    "Extraversion": 3,
+    "Agreeableness": 2,
+    "Neuroticism": 2
+  },
+  "正方一辩": {
+    "Openness": 4,
+    "Conscientiousness": 5,
+    "Extraversion": 3,
+    "Agreeableness": 3,
+    "Neuroticism": 2
+  },
+  "正方二辩": {
+    "Openness": 4,
+    "Conscientiousness": 5,
+    "Extraversion": 3,
+    "Agreeableness": 3,
+    "Neuroticism": 2
+  },
+  "民间团体代表": {
+    "Openness": 4,
+    "Conscientiousness": 3,
+    "Extraversion": 3,
+    "Agreeableness": 4,
+    "Neuroticism": 2
+  },
+  "法医": {
+    "Openness": 4,
+    "Conscientiousness": 5,
+    "Extraversion": 2,
+    "Agreeableness": 3,
+    "Neuroticism": 2
+  },
+  "法官": {
+    "Openness": 4,
+    "Conscientiousness": 5,
+    "Extraversion": 3,
+    "Agreeableness": 3,
+    "Neuroticism": 2
+  },
+  "法律专家": {
+    "Openness": 4,
+    "Conscientiousness": 5,
+    "Extraversion": 3,
+    "Agreeableness": 3,
+    "Neuroticism": 2
+  },
+  "游戏组织者": {
+    "Openness": 4,
+    "Conscientiousness": 4,
+    "Extraversion": 4,
+    "Agreeableness": 4,
+    "Neuroticism": 2
+  },
+  "甲方法律顾问": {
+    "Openness": 4,
+    "Conscientiousness": 5,
+    "Extraversion": 3,
+    "Agreeableness": 4,
+    "Neuroticism": 2
+  },
+  "甲方首席谈判代表": {
+    "Openness": 3,
+    "Conscientiousness": 5,
+    "Extraversion": 4,
+    "Agreeableness": 3,
+    "Neuroticism": 2
+  },
+  "目击者": {
+    "Openness": 3,
+    "Conscientiousness": 4,
+    "Extraversion": 2,
+    "Agreeableness": 3,
+    "Neuroticism": 2
+  },
+  "社交玩家": {
+    "Openness": 4,
+    "Conscientiousness": 2,
+    "Extraversion": 5,
+    "Agreeableness": 3,
+    "Neuroticism": 2
+  },
+  "社会学研究员": {
+    "Openness": 5,
+    "Conscientiousness": 4,
+    "Extraversion": 3,
+    "Agreeableness": 4,
+    "Neuroticism": 2
+  },
+  "竞技玩家": {
+    "Openness": 4,
+    "Conscientiousness": 3,
+    "Extraversion": 3,
+    "Agreeableness": 2,
+    "Neuroticism": 3
+  },
+  "第三方项目顾问": {
+    "Openness": 4,
+    "Conscientiousness": 5,
+    "Extraversion": 3,
+    "Agreeableness": 4,
+    "Neuroticism": 2
+  },
+  "策略玩家": {
+    "Openness": 4,
+    "Conscientiousness": 4,
+    "Extraversion": 3,
+    "Agreeableness": 3,
+    "Neuroticism": 2
+  },
+  "行业代表": {
+    "Openness": 3,
+    "Conscientiousness": 4,
+    "Extraversion": 3,
+    "Agreeableness": 3,
+    "Neuroticism": 2
+  },
+  "被告律师": {
+    "Openness": 4,
+    "Conscientiousness": 5,
+    "Extraversion": 3,
+    "Agreeableness": 2,
+    "Neuroticism": 2
+  },
+  "警官": {
+    "Openness": 3,
+    "Conscientiousness": 5,
+    "Extraversion": 4,
+    "Agreeableness": 3,
+    "Neuroticism": 2
+  },
+  "记者": {
+    "Openness": 5,
+    "Conscientiousness": 4,
+    "Extraversion": 4,
+    "Agreeableness": 3,
+    "Neuroticism": 3
+  },
+  "辩论主席": {
+    "Openness": 4,
+    "Conscientiousness": 5,
+    "Extraversion": 3,
+    "Agreeableness": 4,
+    "Neuroticism": 2
+  }
+}
